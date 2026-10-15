@@ -23,11 +23,18 @@ document.querySelector('.theme-toggle')?.addEventListener('keydown',event=>{if(e
 themeMedia.addEventListener('change',refreshThemeControl);
 refreshThemeControl();
 const menu = document.querySelector('.menu'), navigation = document.querySelector('#navigation');
-function setMenu(open) {
+function setMenu(open, {focusFirst=false}={}) {
   menu?.setAttribute('aria-expanded', String(open));
   navigation?.classList.toggle('open', open);
+  if (open && focusFirst) navigation?.querySelector('a')?.focus();
 }
-menu?.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') !== 'true'));
+menu?.addEventListener('click', () => {
+  const open = menu.getAttribute('aria-expanded') !== 'true';
+  setMenu(open, {focusFirst:open});
+});
+document.addEventListener('focusin', event => {
+  if (menu?.getAttribute('aria-expanded') === 'true' && !navigation?.contains(event.target) && event.target !== menu) setMenu(false);
+});
 navigation?.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu?.getAttribute('aria-expanded') === 'true') {setMenu(false); menu.focus();} });
 window.addEventListener('resize', () => { if (innerWidth > 1160) setMenu(false); });
@@ -75,7 +82,7 @@ window.addEventListener('resize', () => { if (innerWidth > 1160) setMenu(false);
 
 document.querySelectorAll('[data-video]').forEach(button=>button.addEventListener('click',()=>{
  const frame=document.createElement('iframe');
- frame.src=`https://www.youtube-nocookie.com/embed/${button.dataset.video}?autoplay=1`;
+ frame.src=`https://www.youtube-nocookie.com/embed/${button.dataset.video}?autoplay=1&cc_load_policy=1`;
  frame.title=button.dataset.title;frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
  frame.referrerPolicy='strict-origin-when-cross-origin';frame.allowFullscreen=true;
  button.replaceWith(frame);frame.focus();

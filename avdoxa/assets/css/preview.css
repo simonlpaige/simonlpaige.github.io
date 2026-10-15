@@ -110,3 +110,13 @@ header .brand-subtitle{font-size:11px;font-weight:600;letter-spacing:1px;line-he
 @media(forced-colors:active){header{background:Canvas;backdrop-filter:none;-webkit-backdrop-filter:none}.brand-subtitle{color:CanvasText}}
 
 .split>div:has(>a:last-child){display:flex;flex-direction:column;align-self:stretch}.split>div>a:last-child{margin-top:auto;padding-top:20px;align-self:flex-start}.split>img{width:100%;height:auto}
+
+main:focus{outline:none}
+
+/* Final handoff: TDX learning hub and equipment-only purchasing. */
+.tdx-event-feature{display:grid;grid-template-columns:minmax(240px,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,76px);align-items:start}
+.tdx-event-poster{display:block;width:100%;height:auto!important;object-fit:contain!important;aspect-ratio:4/5;border-radius:16px}
+.tdx-poster-link{display:block;max-width:440px}.tdx-event-copy{min-width:0}.tdx-event-copy .button-row{padding-top:20px}
+.tdx-event-artwork{max-width:480px;width:100%;justify-self:center}.event-breadcrumb{padding-top:28px}
+.equipment-sales{align-items:stretch}.equipment-sales .card-end{margin-top:auto;padding-top:20px}
+@media(max-width:760px){.tdx-event-feature{grid-template-columns:1fr}.tdx-poster-link{max-width:400px;width:100%;margin-inline:auto}.tdx-event-copy h2{font-size:clamp(32px,9vw,48px)}}
