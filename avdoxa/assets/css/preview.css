@@ -1,4 +1,4 @@
-@font-face{font-family:Glacial;src:url('/avdoxa/assets/fonts/glacial-regular.otf') format('opentype');font-display:swap;font-weight:400}@font-face{font-family:Glacial;src:url('/avdoxa/assets/fonts/glacial-bold.otf') format('opentype');font-display:swap;font-weight:700}
+@font-face{font-family:Glacial;src:url('../fonts/glacial-regular.otf') format('opentype');font-display:swap;font-weight:400}@font-face{font-family:Glacial;src:url('../fonts/glacial-bold.otf') format('opentype');font-display:swap;font-weight:700}
 :root{color-scheme:light;--bg:#fff;--alt:#f3f5f7;--card:#fff;--ink:#11141a;--muted:#526071;--line:#707d8b;--accent:#28689c;--eyebrow:#28689c;--support:#edf1f5;--shadow:0 18px 50px #11141a0b}
 :root[data-theme=dark]{color-scheme:dark;--bg:#11141a;--alt:#191d24;--card:#20252e;--ink:#f1f2ee;--muted:#bec8d4;--line:#596474;--accent:#28689c;--eyebrow:#9ed3f0;--support:#2f2545;--shadow:0 18px 50px #0002}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#11141a;--alt:#191d24;--card:#20252e;--ink:#f1f2ee;--muted:#bec8d4;--line:#596474;--eyebrow:#9ed3f0;--support:#2f2545;--shadow:0 18px 50px #0002}}

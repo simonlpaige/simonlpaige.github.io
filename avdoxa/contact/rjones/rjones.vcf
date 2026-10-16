@@ -6,6 +6,6 @@ ORG:AVDOXA
 TITLE:Installation Tech
 URL:https://avdoxa.com/contact/rjones/
 ADR;TYPE=WORK:;;10413 W. 84th Terrace;Lenexa;KS;66214;United States
-EMAIL;TYPE=WORK:rjone@avdoxa.com
+EMAIL;TYPE=WORK:rjones@avdoxa.com
 TEL;TYPE=work;VALUE=uri:tel:+19133830243
 END:VCARD
