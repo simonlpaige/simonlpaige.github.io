@@ -66,16 +66,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://simonlpaige.com/writing/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://simonlpaige.com/writing/why-i-build-for-neighborhoods.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://simonlpaige.com/privacy.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
