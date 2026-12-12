@@ -109,7 +109,7 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .feature + .feature { border-left: 1px solid #85847e; }
 .feature img { width: min(78%, 243px); margin-bottom: 1.4rem; }
-.feature h3, .essay h3, .logs h3 {
+.feature h3, .bio h3 {
   font-size: clamp(1.65rem, 2.45vw, 2.25rem);
   font-weight: 560;
   letter-spacing: -.028em;
@@ -124,20 +124,15 @@ a:hover .next, a.next:hover { text-decoration: underline; text-underline-offset:
   .feature:hover img { transform: translateY(-4px) rotate(-2deg); }
   a:hover .next::after, a.next:hover::after { transform: translateX(4px); }
 }
-.spread, .profile, #services { margin-top: 5rem; }
+.spread, #services { margin-top: 5rem; }
 .spread { grid-template-columns: 1fr 1fr; gap: 7%; }
-.spread h2, .profile h2, #services h2 { margin-bottom: 2rem; }
+.spread h2, #services h2 { margin-bottom: 2rem; }
 .index { list-style: none; padding: 0; }
 .index li { margin-bottom: 1.1em; }
 .index a { font-weight: 600; margin-right: .2em; }
-.essay { display: block; text-decoration: none; }
-.essay p { font-size: 1.33rem; margin-block: .7em; font-style: italic; }
-.logs { border-top: 1px solid #aaa; padding-top: 1.4rem; margin-top: 1.6rem; }
-.logs h3 { font-size: 1.4rem; margin-bottom: .5em; }
-.logs a { display: block; width: fit-content; padding-block: .12em; }
-.bio { grid-template-columns: 25% 1fr; gap: 6%; max-width: 920px; margin: auto; }
+.bio { grid-template-columns: 40% 1fr; gap: 6%; max-width: 920px; margin: auto; }
 .bio img { filter: grayscale(1); transform: rotate(-2deg); margin-top: .5rem; }
-.bio p + p, details { margin-top: 1em; }
+.bio p { margin-block: 1em; }
 summary { font-style: italic; cursor: pointer; text-decoration: underline; }
 details[open] summary { margin-bottom: 1em; }
 .offer { text-align: center; margin: auto; max-width: 54ch; font-size: 1.4rem; text-wrap: pretty; }
@@ -176,7 +171,8 @@ details[open] summary { margin-bottom: 1em; }
   .feature h3 { font-size: 1.98rem; }
   .feature + .feature { border-left: 0; border-top: 1px solid #aaa; }
   .spread { margin-top: 1rem; }
-  .profile, #services, #writing { margin-top: 3rem; }
+  #about, #services { margin-top: 3rem; }
+  .bio { text-align: center; }
   .bio img { margin: 0 auto 2rem; width: 180px; }
   .signoff { padding: 3rem 0 min(36vw, 160px); }
   .signoff::after { width: min(100%, 460px); top: auto; aspect-ratio: 500/160; }
@@ -269,8 +265,6 @@ details[open] summary { margin-bottom: 1em; }
 .inside .buildlog h2, .legal h2 { font-size: 2rem; margin: 2rem 0 1rem; }
 .inside .buildlog h1, .legal p { margin-bottom: 1rem; }
 .inside .buildlog p, .legal p { line-height: 1.6; }
-.inside .essay img { margin: 1.5rem 0 2rem; width: 225px; }
-.inside .essay h2, .inside .logs h2 { font-size: 2rem; }
 .inside .site-print { border: 1px solid; filter: grayscale(1); }
 .inside .receipts { font: 1rem/1.6 var(--book); padding: 1rem; }
 .inside .site-footer { font-size: 1rem; letter-spacing: normal; }

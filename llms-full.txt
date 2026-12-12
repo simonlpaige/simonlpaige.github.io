@@ -83,11 +83,6 @@ Twelve years of web development. Answers his own phone. Does not sell user data.
 - **Andersen's HVACR** (https://simonlpaige.github.io/andersen-hvacr/) — HVAC and refrigeration
   for Kansas City restaurants.
 
-## Writing
-
-- Why I Build for Neighborhoods (May 2026):
-  https://simonlpaige.com/writing/why-i-build-for-neighborhoods.html
-
 ## Values and positioning
 
 - Plain language. No marketing adjectives. No AI-speak.
