@@ -3,396 +3,234 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Simon L. Paige - Kansas City builder. Websites for small businesses, tools for the commons.</title>
-  <meta name="description" content="I build durable hand-coded websites for Kansas City small businesses, and open-source tools for stronger communities. One person. Plain HTML. You own the code.">
+  <title>Simon L. Paige | Audiovisual systems, websites and neighborhood projects</title>
+  <meta name="description" content="Audiovisual systems, small business websites and neighborhood software in Kansas City, Missouri.">
   <meta name="author" content="Simon L. Paige">
   <link rel="canonical" href="https://simonlpaige.com/">
 
   <!-- OpenGraph -->
-  <meta property="og:title" content="Simon L. Paige - Kansas City builder">
-  <meta property="og:description" content="Hand-coded websites for KC small businesses, and open tools for stronger communities.">
+  <meta property="og:title" content="Simon L. Paige | Audiovisual systems, websites and neighborhood projects">
+  <meta property="og:description" content="Audiovisual systems, small business websites and neighborhood software in Kansas City, Missouri.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://simonlpaige.com/">
-  <meta property="og:image" content="https://simonlpaige.com/assets/og-image.png">
+  <meta property="og:image" content="https://simonlpaige.com/assets/simon.jpg">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Simon L. Paige - Kansas City builder">
-  <meta name="twitter:description" content="Hand-coded websites for KC small businesses, and open tools for stronger communities.">
+  <meta name="twitter:title" content="Simon L. Paige | Audiovisual systems, websites and neighborhood projects">
+  <meta name="twitter:description" content="Audiovisual systems, small business websites and neighborhood software in Kansas City, Missouri.">
 
   <!-- Favicons -->
-  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="/assets/ink/worm.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
   <link rel="apple-touch-icon" href="/assets/favicon-192.png">
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=JetBrains+Mono:wght@500;600&display=swap">
-  <link rel="stylesheet" href="/css/site.css">
-
-  <!-- Feed -->
-  <link rel="alternate" type="application/rss+xml" title="Simon L. Paige - Projects" href="/feed.xml">
-  <link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
-
-  <!-- Structured data: Person + ProfessionalService -->
+  <link rel="stylesheet" href="/css/ink.css">
+  <link rel="alternate" type="text/plain" title="Project overview" href="/llms.txt">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://simonlpaige.com/#simon",
-        "name": "Simon L. Paige",
-        "url": "https://simonlpaige.com",
-        "jobTitle": "Builder",
-        "description": "Kansas City builder. Hand-coded websites for small businesses, open-source tools for stronger communities.",
-        "email": "simon@simonlpaige.com",
-        "telephone": "+1-816-316-0092",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Kansas City",
-          "addressRegion": "MO",
-          "addressCountry": "US"
-        },
-        "sameAs": [
-          "https://github.com/simonlpaige"
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://simonlpaige.com/#simon",
+      "name": "Simon L. Paige",
+      "url": "https://simonlpaige.com",
+      "jobTitle": "Business Development Manager",
+      "description": "Audiovisual systems, small business websites and neighborhood software in Kansas City, Missouri.",
+      "email": "simon@simonlpaige.com",
+      "telephone": "+1-816-316-0092",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kansas City",
+        "addressRegion": "MO",
+        "addressCountry": "US"
       },
-      {
-        "@type": "ProfessionalService",
-        "@id": "https://simonlpaige.com/#web-design",
-        "name": "Simon L. Paige Web Design",
-        "url": "https://simonlpaige.com/web-design/",
-        "description": "Custom hand-coded websites for Kansas City small businesses.",
-        "priceRange": "$399-$1299",
-        "areaServed": { "@type": "City", "name": "Kansas City" },
-        "provider": { "@id": "https://simonlpaige.com/#simon" },
-        "parentOrganization": { "@type": "Organization", "name": "Groundlayer LLC" }
+      "sameAs": [
+        "https://github.com/simonlpaige"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://simonlpaige.com/#web-design",
+      "name": "Simon L. Paige Web Design",
+      "url": "https://simonlpaige.com/web-design/",
+      "description": "Custom hand-coded websites for Kansas City small businesses.",
+      "priceRange": "$399-$1299",
+      "areaServed": {
+        "@type": "City",
+        "name": "Kansas City"
       },
-      {
-        "@type": "Service",
-        "@id": "https://simonlpaige.com/#single-brain",
-        "name": "Single Brain",
-        "url": "https://simonlpaige.com/single-brain/",
-        "description": "A private chat-based assistant that remembers everything about your business and answers questions in plain English. One-time build, you own it.",
-        "priceRange": "$4500-$15000+",
-        "areaServed": { "@type": "City", "name": "Kansas City" },
-        "provider": { "@id": "https://simonlpaige.com/#simon" }
+      "provider": {
+        "@id": "https://simonlpaige.com/#simon"
       },
-      {
-        "@type": "CreativeWork",
-        "name": "Commonweave",
-        "url": "https://simonlpaige.com/commonweave/",
-        "creator": { "@id": "https://simonlpaige.com/#simon" },
-        "description": "A framework for the effortless economy."
-      },
-      {
-        "@type": "CreativeWork",
-        "name": "Neighborhood OS",
-        "url": "https://neighborhoodos.org",
-        "creator": { "@id": "https://simonlpaige.com/#simon" },
-        "description": "A toolkit for building stronger communities."
-      },
-      {
-        "@type": "SoftwareApplication",
-        "name": "CryptoWorm",
-        "url": "https://github.com/simonlpaige/cryptoworm",
-        "creator": { "@id": "https://simonlpaige.com/#simon" },
-        "description": "Open-source BTC/USD trading bot with LLM-driven hypothesis generation, walk-forward validation, and a Stage 1 yield-stack portfolio. Runs locally.",
-        "applicationCategory": "FinanceApplication",
-        "license": "https://opensource.org/licenses/MIT"
-      },
-      {
-        "@type": "CreativeWork",
-        "name": "Commonweave",
-        "url": "https://simonlpaige.com/commonweave/",
-        "creator": { "@id": "https://simonlpaige.com/#simon" },
-        "description": "A framework for the effortless economy, with a living global directory."
-      },
-      {
-        "@type": "LocalBusiness",
-        "@id": "https://brooksideparty.com/#bpw",
-        "name": "Brookside Party Warehouse",
-        "url": "https://brooksideparty.com/",
-        "description": "Balloons, helium filling, party supplies, costumes year-round. Locally owned on 63rd Street in the Brookside neighborhood of Kansas City.",
-        "telephone": "+1-816-333-2332",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "103 W 63rd St",
-          "addressLocality": "Kansas City",
-          "addressRegion": "MO",
-          "postalCode": "64113",
-          "addressCountry": "US"
-        },
-        "creator": { "@id": "https://simonlpaige.com/#simon" }
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Groundlayer LLC"
       }
-    ]
-  }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://simonlpaige.com/#single-brain",
+      "name": "Single Brain",
+      "url": "https://simonlpaige.com/single-brain/",
+      "description": "A private chat-based assistant that remembers everything about your business and answers questions in plain English. One-time build, you own it.",
+      "priceRange": "$4500-$15000+",
+      "areaServed": {
+        "@type": "City",
+        "name": "Kansas City"
+      },
+      "provider": {
+        "@id": "https://simonlpaige.com/#simon"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "name": "AV systems portfolio",
+      "url": "https://simonlpaige.com/portfolio/",
+      "author": {
+        "@id": "https://simonlpaige.com/#simon"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Neighborhood OS",
+      "url": "https://neighborhoodos.org",
+      "creator": {
+        "@id": "https://simonlpaige.com/#simon"
+      },
+      "description": "A toolkit for building stronger communities."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "CryptoWorm",
+      "url": "https://github.com/simonlpaige/cryptoworm",
+      "creator": {
+        "@id": "https://simonlpaige.com/#simon"
+      },
+      "description": "Open-source BTC/USD trading bot with LLM-driven hypothesis generation, walk-forward validation, and a Stage 1 yield-stack portfolio. Runs locally.",
+      "applicationCategory": "FinanceApplication",
+      "license": "https://opensource.org/licenses/MIT"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Commonweave",
+      "url": "https://simonlpaige.com/commonweave/",
+      "creator": {
+        "@id": "https://simonlpaige.com/#simon"
+      },
+      "description": "A framework for the effortless economy, with a living global directory."
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://brooksideparty.com/#bpw",
+      "name": "Brookside Party Warehouse",
+      "url": "https://brooksideparty.com/",
+      "description": "Balloons, helium filling, party supplies, costumes year-round. Locally owned on 63rd Street in the Brookside neighborhood of Kansas City.",
+      "telephone": "+1-816-333-2332",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "103 W 63rd St",
+        "addressLocality": "Kansas City",
+        "addressRegion": "MO",
+        "postalCode": "64113",
+        "addressCountry": "US"
+      },
+      "creator": {
+        "@id": "https://simonlpaige.com/#simon"
+      }
+    }
+  ]
+}
   </script>
 </head>
 <body>
-
   <a class="skip-link" href="#main">Skip to content</a>
-
-  <!-- Header -->
-  <header class="site-header">
-    <div class="wrap">
-      <a href="/" class="brand" aria-label="Simon L. Paige, home">
-        <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-          <rect x="2" y="2" width="36" height="36" fill="none" stroke="#16110a" stroke-width="1.4"/>
-          <rect x="6" y="6" width="28" height="28" fill="none" stroke="#16110a" stroke-width="0.6" opacity="0.7"/>
-          <rect x="12" y="11" width="16" height="3" fill="#16110a"/>
-          <rect x="12" y="14" width="3" height="6" fill="#16110a"/>
-          <rect x="12" y="20" width="16" height="3" fill="#16110a"/>
-          <rect x="25" y="23" width="3" height="6" fill="#16110a"/>
-          <rect x="12" y="29" width="16" height="3" fill="#a8442a"/>
-        </svg>
-        <span class="brand-name">Simon L<span class="dot">.</span> Paige</span>
-      </a>
-      <nav aria-label="Main">
-        <ul class="site-nav">
-          <li><a href="#work">Work</a></li>
-          <li><a href="#services">Build</a></li>
-          <li><a href="#projects">Open</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-      <span class="est-badge">Est . MMXXVI</span>
-    </div>
+  <header class="mast">
+    <a class="place" href="/" aria-label="Simon L. Paige, home">
+      <img src="/assets/ink/city.svg" width="80" height="35" alt="">
+      <span>Kansas City, Missouri</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="/#work">Work</a>
+      <a href="/#projects">Projects</a>
+      <a href="/#about">About</a>
+      <a href="/#contact"><img src="/assets/ink/letter.svg" width="24" height="19" alt="">Contact</a>
+    </nav>
   </header>
-
   <main id="main">
+    <section class="cover" aria-labelledby="name">
+      <h1 id="name">Simon L. Paige</h1>
+      <p>Audiovisual systems, local websites &amp; neighborhood software</p>
+    </section>
 
-    <!-- Hero -->
-    <section class="hero">
-      <div class="wrap">
-        <p class="sheet-tag">Sheet . index</p>
-        <h1>I build durable websites and software for <em>Kansas&nbsp;City</em> small businesses, and open tools for stronger communities.</h1>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <p class="subhead">Hand-coded sites that don't break when some platform updates. Apps and tools when you need them. Open-source projects for the kind of software neighborhoods actually need. If you've got an idea, let's talk.</p>
-        <div class="cta-row">
-          <a href="/web-design/" class="btn btn-primary">Hire me to build your site</a>
-          <a href="#projects" class="btn btn-secondary">See the projects</a>
-        </div>
-        <p class="hero-meta">live in under a week  .  you own the code  .  no subscription traps</p>
+    <section class="folio" id="work" aria-labelledby="work-title">
+      <h2 class="rule" id="work-title">Selected work</h2>
+      <div class="columns">
+        <a class="feature" href="/portfolio/">
+          <img src="/assets/ink/speaker.svg" alt="" width="305" height="198">
+          <h3>Sound &amp; Lighting</h3>
+          <p>AV design, installation and commissioning for theaters, schools and courtrooms.</p>
+          <span class="next">AV portfolio</span>
+        </a>
+        <a class="feature" href="/web-design/">
+          <img src="/assets/ink/computer.svg" alt="" width="305" height="198">
+          <h3>Web Design</h3>
+          <p>Everyday Produce on Wornall Road and Brookside Party Warehouse on 63rd Street.</p>
+          <span class="next">See the websites</span>
+        </a>
+        <a class="feature" href="https://neighborhoodos.org/">
+          <img src="/assets/ink/houses.svg" alt="" width="305" height="198">
+          <h3>Neighborhood OS</h3>
+          <p>A neighborhood guide to local services, public meetings and community resources.</p>
+          <span class="next">Visit Neighborhood OS</span>
+        </a>
       </div>
     </section>
 
-    <!-- Work (client sites) -->
-    <section class="section" id="work">
-      <div class="wrap">
-        <p class="section-eyebrow">Recent  .  KC  .  Work</p>
-        <h2 class="section-heading">Sites I built and still <em>run</em>.</h2>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <div class="work-grid">
-
-          <a href="https://everyday-produce.com" class="work-card" target="_blank" rel="noopener">
-            <div class="work-card-image">
-              <picture>
-                <source srcset="/assets/portfolio/everyday-produce-home.webp" type="image/webp">
-                <img src="/assets/portfolio/everyday-produce-home.png" alt="Everyday Produce homepage showing seasonal produce gallery" loading="lazy" width="1600" height="900">
-              </picture>
-            </div>
-            <div class="work-card-body">
-              <div class="card-title">Everyday Produce</div>
-              <p class="card-tagline">Neighborhood produce stand, open since 1985.</p>
-              <div class="card-meta">
-                <span class="card-tag">Waldo, Kansas City</span>
-                <span class="card-link">everyday-produce.com  &rarr;</span>
-              </div>
-            </div>
-          </a>
-
-          <a href="https://brooksideparty.com/" class="work-card">
-            <div class="work-card-image">
-              <img src="/assets/portfolio/brookside-party-warehouse-home.png" alt="Brookside Party Warehouse homepage screenshot showing the live site" loading="lazy" width="1200" height="800">
-            </div>
-            <div class="work-card-body">
-              <div class="card-title">Brookside Party Warehouse</div>
-              <p class="card-tagline">Balloons, costumes, and party supplies. Locally owned since the Brookside paper-warehouse days.</p>
-              <div class="card-meta">
-                <span class="card-tag">Brookside, Kansas City</span>
-                <span class="card-link">brooksideparty.com &rarr;</span>
-              </div>
-            </div>
-          </a>
-
-        </div>
-        <p class="section-footer-link"><a href="/web-design/">See pricing and plans  &rarr;</a></p>
-      </div>
-    </section>
-
-    <!-- Services -->
-    <section class="section" id="services">
-      <div class="wrap">
-        <p class="section-eyebrow">What  .  I  .  Build</p>
-        <h2 class="section-heading">What I build for <em>Kansas City</em> businesses.</h2>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-
-        <div class="projects-grid">
-
-          <a href="/web-design/" class="project-card">
-            <div class="project-name">Web design</div>
-            <p class="project-desc">Custom hand-coded websites for Kansas City small businesses. $399 to build, $29 a month to keep running. You own the code.</p>
-            <span class="project-link">See plans  &rarr;</span>
-          </a>
-
-          <a href="https://anvilshare.ai" class="project-card" target="_blank" rel="noopener">
-            <div class="project-name">Service replacement tools</div>
-            <p class="project-desc">Through Anvilshare, I audit your software stack and build private replacements for the SaaS bills that aren't pulling their weight. Includes Single Brain, the private business memory.</p>
-            <span class="project-link">anvilshare.ai  &rarr;</span>
-          </a>
-
-          <a href="https://rivaldrop.com/local/" class="project-card" target="_blank" rel="noopener">
-            <div class="project-name">Local competitor pricing</div>
-            <p class="project-desc">Through RivalDrop, I run weekly competitor scans on local businesses near you and tell you exactly where you're priced wrong. Starts at $99 a month.</p>
-            <span class="project-link">rivaldrop.com/local  &rarr;</span>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Feynman paragraph -->
-    <section class="feynman">
-      <div class="wrap">
-        <p class="body-text">A Wix or Squarespace site is software you're renting. You pay $20 to $30 a month, you do all the work of building it, and when you stop paying, it disappears. What I build is a file. Plain HTML and CSS on a server. It doesn't need a subscription to exist. It doesn't break when a platform updates. It works exactly as well in five years as it does today. You're paying $29 a month for me to keep it running. <strong>That's it.</strong></p>
-      </div>
-    </section>
-
-    <!-- Personal Projects -->
-    <section class="section" id="projects">
-      <div class="wrap">
-        <p class="section-eyebrow">Open  .  Projects</p>
-        <h2 class="section-heading">Tools for the <em>commons</em>.</h2>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <p class="body-text section-intro">Alongside client work, I build open-source things I think should exist. If any of this sounds like something you're working on too, come say hi.</p>
-
-        <div class="projects-grid">
-
-          <a href="/commonweave/" class="project-card">
-            <div class="project-name">Commonweave</div>
-            <p class="project-desc">A framework for the effortless economy. Community-owned infrastructure for the basics.</p>
-            <span class="project-link">Read the framework  &rarr;</span>
-          </a>
-
-          <a href="https://neighborhoodos.org" class="project-card" target="_blank" rel="noopener">
-            <div class="project-name">Neighborhood OS</div>
-            <p class="project-desc">A toolkit for building stronger communities. Neighborhoods run themselves better when they have the right tools.</p>
-            <span class="project-link">neighborhoodos.org  &rarr;</span>
-          </a>
-
-          <a href="/WaldoNet/" class="project-card" target="_blank" rel="noopener">
-            <div class="project-name">WaldoNet</div>
-            <p class="project-desc">A neighborhood AI literacy program in Waldo, KC. Workshops, a governance co-op, and a local inference server running free models for the community.</p>
-            <span class="project-link">waldonet.simonlpaige.com  &rarr;</span>
-          </a>
-
-          <a href="https://github.com/simonlpaige/privacyworm" class="project-card" target="_blank" rel="noopener">
-            <div class="project-name">PrivacyWorm</div>
-            <p class="project-desc">Open-source agent that scans data-broker sites for your info and files opt-out requests on your behalf. Runs on your machine. Your data never leaves.</p>
-            <span class="project-link">github.com/simonlpaige/privacyworm  &rarr;</span>
-          </a>
-          <a href="https://github.com/simonlpaige/cryptoworm" class="project-card" target="_blank" rel="noopener">
-            <div class="project-name">CryptoWorm</div>
-            <p class="project-desc">Open-source BTC/USD trading bot with LLM-driven pattern discovery, walk-forward validation, and a Stage 1 yield-stack portfolio. All strategies backtested before going live. Runs on your machine.</p>
-            <span class="project-link">github.com/simonlpaige/cryptoworm  &rarr;</span>
-          </a>
-
-          <a href="https://github.com/simonlpaige" class="project-card" target="_blank" rel="noopener">
-            <div class="project-name">GitHub</div>
-            <p class="project-desc">All the code, in public. Smaller tools, experiments, and the source for everything above.</p>
-            <span class="project-link">github.com/simonlpaige  &rarr;</span>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- About -->
-    <section class="section about" id="about">
-      <div class="wrap">
-        <p class="section-eyebrow">About</p>
-        <h2 class="section-heading">Simon L. Paige</h2>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <div class="about-grid">
-          <div class="about-portrait">
-            <img src="/assets/simon.jpg" alt="Simon L. Paige, Kansas City builder" width="320" height="320" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" loading="lazy">
-            <div class="portrait-placeholder" aria-hidden="true">
-              <span>S.L.P.</span>
-            </div>
-          </div>
-          <div class="about-text">
-            <p class="body-text">Simon L. Paige, Kansas City, Missouri.</p>
-            <p class="body-text">Audiovisual system design, installation and commissioning. AVIXA CTS, CTS-I and CTS-D. <a href="/portfolio/">AV portfolio</a></p>
-            <p class="body-text">Websites for Everyday Produce and Brookside Party Warehouse. Community projects include Commonweave and Neighborhood OS.</p>
+    <div class="folio spread">
+      <section id="projects">
+        <h2 class="rule">Open projects</h2>
+        <ul class="index">
+          <li><a href="/commonweave/">Commonweave</a> A map of co-ops, land trusts, and mutual aid groups around the world.</li>
+          <li><a href="/WaldoNet/">WaldoNet</a> A proposal for neighbors here in Waldo to run a shared AI server and teach each other how to use it.</li>
+          <li><a href="https://github.com/simonlpaige/privacyworm">PrivacyWorm</a> A program that looks for your information on data broker sites and helps you opt out.</li>
+          <li><a href="https://github.com/simonlpaige/cryptoworm">CryptoWorm</a> A local experiment in testing Bitcoin trading strategies against historical data.</li>
+        </ul>
+        <a class="next" href="https://github.com/simonlpaige">More on GitHub</a>
+      </section>
+      <section id="about">
+        <h2 class="rule">About</h2>
+        <div class="bio">
+          <img src="/assets/simon.jpg" alt="Simon L. Paige" width="545" height="606" loading="lazy">
+          <div>
+            <h3>Simon L. Paige</h3>
+            <p>Waldo, Kansas City, Missouri</p>
+            <p>AVIXA CTS, CTS-I, CTS-D<br>Q-SYS Level 2</p>
+            <a class="next" href="/portfolio/#credentials">Full credentials</a>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- Collaborate -->
-    <section class="section collaborate" id="collaborate">
-      <div class="wrap">
-        <p class="section-eyebrow">Collaborate</p>
-        <h2 class="section-heading">Got an idea? Let's <em>build it</em>.</h2>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <p class="body-text">Website, app, tool, automation, weird little experiment. If you've got something you want to make, I'm probably up for it. I'd rather try and learn than say no out of habit.</p>
-        <p class="body-text">Open to: building your idea, contributing to your project, having you contribute to mine, swapping notes, or just being in each other's corner.</p>
-        <div class="cta-row" style="margin-top: 32px;">
-          <a href="mailto:simon@simonlpaige.com?subject=Collaborate%20%2D%20%3Cyour%20project%3E" class="btn btn-primary">Email me about collaborating</a>
-          <a href="https://github.com/simonlpaige" class="btn btn-secondary" target="_blank" rel="noopener">See my GitHub</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="section contact" id="contact">
-      <div class="wrap">
-        <p class="section-eyebrow">Get  .  In  .  Touch</p>
-        <h2 class="section-heading">Let's <em>talk</em>.</h2>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <p class="body-text">One person. Call, text, or email and I'll write back personally.</p>
-        <div class="contact-card">
-          <div class="contact-line">
-            <span class="contact-label">Call</span>
-            <a href="tel:+18163160092" class="contact-val">(816) 316-0092</a>
-          </div>
-          <div class="contact-line">
-            <span class="contact-label">Email</span>
-            <a href="mailto:simon@simonlpaige.com" class="contact-val">simon@simonlpaige.com</a>
-          </div>
-          <div class="contact-line">
-            <span class="contact-label">Where</span>
-            <span class="contact-val">Kansas City metro</span>
-          </div>
-          <div class="contact-line">
-            <span class="contact-label">Code</span>
-            <a href="https://github.com/simonlpaige" class="contact-val" target="_blank" rel="noopener">github.com/simonlpaige</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-left">Simon L<span class="dot">.</span> Paige</div>
-      <div class="footer-right">
-        <a href="/web-design/">Web design</a>
-        <a href="/single-brain/">Single Brain</a>
-        <a href="/commonweave/">Commonweave</a>
-        <a href="https://neighborhoodos.org">Neighborhood OS</a>
-        <a href="/privacy.html">Privacy</a>
-        <a href="/terms.html">Terms</a>
-      </div>
+      </section>
     </div>
-    <div class="footer-credit">Built in Kansas City  .  Plain HTML, by hand  .  <a href="tel:+18163160092">(816)&nbsp;316&#8209;0092</a>  .  <a href="mailto:simon@simonlpaige.com">simon@simonlpaige.com</a>  .  MMXXVI</div>
-  </footer>
 
+    <section class="folio" id="services">
+      <h2 class="rule">Working together</h2>
+      <p class="offer"><a href="/portfolio/">AV design and commissioning</a> · <a href="/plans/">Websites from $399</a><br><a href="https://anvilshare.ai/">Business automation</a> · <a href="https://rivaldrop.com/local/">Local price monitoring</a></p>
+    </section>
+    <section id="contact" class="signoff">
+      <div id="collaborate">
+        <h2>Contact Simon</h2>
+        <a href="mailto:simon@simonlpaige.com">simon@simonlpaige.com</a>
+        <a href="tel:+18163160092">(816) 316-0092</a>
+      </div>
+    </section>
+  </main>
+  <footer class="folio colophon">
+    <span>Simon L. Paige &nbsp;·&nbsp; Kansas City, MO</span>
+    <a href="/web-design/">Web design</a>
+    <a href="/single-brain/">Single Brain</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="#main">Back to top ↑</a>
+  </footer>
 </body>
 </html>
-
