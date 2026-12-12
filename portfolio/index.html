@@ -16,13 +16,10 @@
   <meta name="twitter:title" content="AV Systems Portfolio - Simon L. Paige">
   <meta name="twitter:description" content="AV systems portfolio: 21 venues — performing arts, government, convention centers, education, and corporate facilities.">
 
-  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="/assets/ink/worm.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
   <link rel="apple-touch-icon" href="/assets/favicon-192.png">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=JetBrains+Mono:wght@500;600&display=swap">
   <link rel="stylesheet" href="/css/site.css">
 
   <script type="application/ld+json">
@@ -67,48 +64,34 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="/css/ink.css">
 </head>
-<body>
+<body class="inside">
 
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap">
-      <a href="/" class="brand" aria-label="Simon L. Paige, home">
-        <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-          <rect x="2" y="2" width="36" height="36" fill="none" stroke="#16110a" stroke-width="1.4"/>
-          <rect x="6" y="6" width="28" height="28" fill="none" stroke="#16110a" stroke-width="0.6" opacity="0.7"/>
-          <rect x="12" y="11" width="16" height="3" fill="#16110a"/>
-          <rect x="12" y="14" width="3" height="6" fill="#16110a"/>
-          <rect x="12" y="20" width="16" height="3" fill="#16110a"/>
-          <rect x="25" y="23" width="3" height="6" fill="#16110a"/>
-          <rect x="12" y="29" width="16" height="3" fill="#a8442a"/>
-        </svg>
-        <span class="brand-name">Simon L<span class="dot">.</span> Paige</span>
-      </a>
-      <nav aria-label="Main">
-        <ul class="site-nav">
-          <li><a href="/#work">Work</a></li>
-          <li><a href="/#services">Build</a></li>
-          <li><a href="/#projects">Open</a></li>
-          <li><a href="/portfolio/" aria-current="page">AV</a></li>
-          <li><a href="/#about">About</a></li>
-          <li><a href="/#contact">Contact</a></li>
-        </ul>
-      </nav>
-      <span class="est-badge">Est . MMXXVI</span>
-    </div>
+  <header class="mast">
+    <a class="place" href="/" aria-label="Simon L. Paige, home">
+      <img src="/assets/ink/city.svg" width="80" height="35" alt="">
+      <span>Simon L. Paige</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="/#work">Work</a>
+      <a href="/#projects">Projects</a>
+      <a href="/writing/">Writing</a>
+      <a href="/#about">About</a>
+      <a href="/#contact"><img src="/assets/ink/letter.svg" width="24" height="19" alt="">Contact</a>
+    </nav>
   </header>
 
   <main id="main">
 
     <!-- Hero -->
-    <section class="hero">
+    <section class="hero illustrated audio">
       <div class="wrap">
-        <p class="sheet-tag">Sheet . av-systems</p>
-        <h1>Audiovisual systems that <em>work</em> on day one and keep working.</h1>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <p class="subhead">I commission, integrate, and program AV systems for courtrooms, council chambers, classrooms, theaters, houses of worship, and corporate spaces. CTS-I / CTS-D certified. Q-SYS Level 2. Extron, Biamp, Crestron, ETC, d&amp;b, L-Acoustics. I also write automation tools in Python and Lua to make commissioning faster and more reliable.</p>
+        <h1>Sound, lighting <em>&amp; video</em></h1>
+        <p class="subhead">I design and commission AV systems for theaters, courtrooms, churches and schools. I also write Python and Lua scripts to check signal paths and test rooms before handoff.</p>
+        <p class="credentials">CTS-I &nbsp;·&nbsp; CTS-D &nbsp;·&nbsp; Q-SYS Level 2</p>
         <div class="cta-row">
           <a href="mailto:simon@simonlpaige.com?subject=AV%20Systems%20Inquiry" class="btn btn-primary">Talk about a project</a>
           <a href="#projects" class="btn btn-secondary">See the work</a>
@@ -120,23 +103,31 @@
     <section class="section" id="projects">
       <div class="wrap">
         <p class="section-eyebrow">Client Portfolio</p>
-        <h2 class="section-heading">21 venues across Kansas City <em>and beyond</em>.</h2>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <p class="body-text">These are the clients I've designed, sold, installed, and commissioned AV systems for over the last several years. Performing arts centers, courtrooms, convention halls, school districts, and federal facilities — each one a full-cycle project from site assessment through operator training.</p>
+        <h2 class="section-heading">AV work across Kansas City and beyond</h2>
+        <p class="body-text">Across these 21 venues and clients, my role varies by project, from the first site visit and system design to installation, programming and operator training.</p>
+        <nav class="jump" aria-label="AV portfolio sections">
+          <a href="#arts">Theaters and museums</a>
+          <a href="#civic">Civic spaces</a>
+          <a href="#conventions">Convention centers</a>
+          <a href="#schools">Schools</a>
+          <a href="#studios">Studios</a>
+          <a href="#systems">Equipment</a>
+          <a href="#automation">Automation</a>
+          <a href="#credentials">Credentials</a>
+        </nav>
       </div>
     </section>
 
     <!-- Performing Arts -->
-    <section class="section">
+    <section class="section" id="arts">
       <div class="wrap">
-        <p class="section-eyebrow">Performing Arts  .  &amp;  .  Cultural Venues</p>
+        <p class="section-eyebrow">Performing Arts &amp; Cultural Venues</p>
         <h2 class="section-heading">Theaters, concert halls, <em>museums</em>.</h2>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
         <div class="projects-grid">
 
           <div class="project-card">
-            <div class="project-name">Kauffman Center for the Performing Arts</div>
+            <h3 class="project-name">Kauffman Center for the Performing Arts</h3>
             <p class="project-desc">One of the world's great concert halls. Muriel Kauffman Theatre (1,800 seats) and Helzberg Hall (1,600 seats). AV systems across both halls including L-Acoustics line arrays, d&amp;b audio, ETC lighting, and broadcast infrastructure.</p>
             <div class="card-meta">
               <span class="card-tag">Kansas City, MO</span>
@@ -147,7 +138,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">Starlight Auditorium</div>
+            <h3 class="project-name">Starlight Auditorium</h3>
             <p class="project-desc">Kansas City's largest continually operating performing arts organization, active since 1950. Outdoor amphitheater hosting Broadway, concerts, and community programs. AV and sound reinforcement systems across the venue.</p>
             <div class="card-meta">
               <span class="card-tag">Kansas City, MO</span>
@@ -157,7 +148,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">American Jazz Museum &amp; Jazz District</div>
+            <h3 class="project-name">American Jazz Museum &amp; Jazz District</h3>
             <p class="project-desc">Interactive museum in the historic 18th &amp; Vine Jazz District. AV systems for exhibits, performance spaces, and the Blue Room jazz club. The Gem Theater anchors the cultural corridor.</p>
             <div class="card-meta">
               <span class="card-tag">Kansas City, MO</span>
@@ -166,7 +157,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">The Music Hall Kansas City</div>
+            <h3 class="project-name">The Music Hall Kansas City</h3>
             <p class="project-desc">Historic performance venue in the Kansas City Convention Center complex. AV production and sound reinforcement for touring shows, concerts, and live events.</p>
             <div class="card-meta">
               <span class="card-tag">Kansas City, MO</span>
@@ -175,7 +166,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">Boone Theater</div>
+            <h3 class="project-name">Boone Theater</h3>
             <p class="project-desc">Immersive audio system design and commissioning. Multi-channel surround sound environment for theatrical productions and experimental performance works.</p>
             <div class="card-meta">
               <span class="card-tag">Kansas City, MO</span>
@@ -184,7 +175,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">Gem Theater</div>
+            <h3 class="project-name">Gem Theater</h3>
             <p class="project-desc">Historic 500-seat theater in the 18th &amp; Vine Jazz District. AV system integration for live jazz performances, community events, and film screenings.</p>
             <div class="card-meta">
               <span class="card-tag">Kansas City, MO</span>
@@ -193,7 +184,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">Orpheum Theatre</div>
+            <h3 class="project-name">Orpheum Theatre</h3>
             <p class="project-desc">Historic downtown theater in Wichita, KS. AV and production systems integration for touring Broadway, concerts, and community performances.</p>
             <div class="card-meta">
               <span class="card-tag">Wichita, KS</span>
@@ -202,24 +193,23 @@
           </div>
 
         </div>
+        <p class="body-text" style="margin-top: 32px; font-size: 1rem;">
+          For a look backstage at several of these venues, read
+          <a href="https://www.classicalkc.org/features/2026-05-06/kansas-city-music-venues-depend-on-these-behind-the-scenes-experts">Classical KC’s story about local stagehands and technicians</a>.
+        </p>
       </div>
-
-      <p class="body-text" style="margin-top: 32px; font-size: 0.875rem; color: var(--ink-soft);">
-        <em>Related:</em> Classical KC featured several of these venues in <a href="https://www.classicalkc.org/features/2026-05-06/kansas-city-music-venues-depend-on-these-behind-the-scenes-experts" style="color: var(--cherokee);">a May 2026 article</a> about the stagehands and technicians who keep Kansas City's performance venues running — Kauffman Center, Starlight, Music Hall, and the Overland Park Convention Center.
-      </p>
     </section>
 
     <!-- Government & Civic -->
-    <section class="section">
+    <section class="section" id="civic">
       <div class="wrap">
-        <p class="section-eyebrow">Government  .  &amp;  .  Civic</p>
+        <p class="section-eyebrow">Government &amp; Civic</p>
         <h2 class="section-heading">Courtrooms, chambers, <em>federal facilities</em>.</h2>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
         <div class="projects-grid">
 
           <div class="project-card">
-            <div class="project-name">Federal Reserve Bank of Kansas City</div>
+            <h3 class="project-name">Federal Reserve Bank of Kansas City</h3>
             <p class="project-desc">Secure AV systems for one of twelve Federal Reserve Banks. Boardroom and conference room integration with classified-environment protocols. Requires background clearance for on-site work.</p>
             <div class="card-meta">
               <span class="card-tag">Kansas City, MO</span>
@@ -229,7 +219,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">Jackson County MO Courts</div>
+            <h3 class="project-name">Jackson County MO Courts</h3>
             <p class="project-desc">Full courtroom AV integration: Q-SYS DSP and control, multi-camera video, assistive listening, evidence presentation, and judge/attorney UC integration across multiple courtrooms. Zero punch-list items at handoff.</p>
             <div class="card-meta">
               <span class="card-tag">Kansas City, MO</span>
@@ -239,7 +229,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">Jackson County MO Legislature</div>
+            <h3 class="project-name">Jackson County MO Legislature</h3>
             <p class="project-desc">Legislative chamber AV systems: live broadcast, public comment, assisted listening, recording and streaming for public meetings. Operator training for county staff.</p>
             <div class="card-meta">
               <span class="card-tag">Kansas City, MO</span>
@@ -248,7 +238,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">City of Kansas City</div>
+            <h3 class="project-name">City of Kansas City</h3>
             <p class="project-desc">Municipal AV systems across multiple city facilities including council chambers, meeting rooms, and public-facing spaces.</p>
             <div class="card-meta">
               <span class="card-tag">Kansas City, MO</span>
@@ -257,7 +247,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">City of Parkville MO</div>
+            <h3 class="project-name">City of Parkville MO</h3>
             <p class="project-desc">City government AV systems for council chambers and municipal facilities.</p>
             <div class="card-meta">
               <span class="card-tag">Parkville, MO</span>
@@ -270,16 +260,15 @@
     </section>
 
     <!-- Convention Centers -->
-    <section class="section">
+    <section class="section" id="conventions">
       <div class="wrap">
-        <p class="section-eyebrow">Convention Centers  .  &amp;  .  Large Venues</p>
+        <p class="section-eyebrow">Convention Centers &amp; Large Venues</p>
         <h2 class="section-heading">Spaces that host <em>thousands</em>.</h2>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
         <div class="projects-grid">
 
           <div class="project-card">
-            <div class="project-name">Kansas City Convention Center</div>
+            <h3 class="project-name">Kansas City Convention Center</h3>
             <p class="project-desc">Major convention facility hosting events from 100 to 10,000+ attendees. Distributed AV, digital signage, paging, and production systems across exhibit halls, ballrooms, and meeting rooms.</p>
             <div class="card-meta">
               <span class="card-tag">Kansas City, MO</span>
@@ -288,7 +277,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">Bartle Hall Pylon Towers</div>
+            <h3 class="project-name">Bartle Hall Pylon Towers</h3>
             <p class="project-desc">Iconic lighting system integration for the four rooftop pylons that define the Kansas City skyline. Architectural DMX control and synchronized lighting across the convention center complex.</p>
             <div class="card-meta">
               <span class="card-tag">Kansas City, MO</span>
@@ -298,7 +287,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">Overland Park Convention Center</div>
+            <h3 class="project-name">Overland Park Convention Center</h3>
             <p class="project-desc">Suburban convention facility with ballrooms, exhibit space, and meeting rooms. AV systems for events, conferences, and banquets.</p>
             <div class="card-meta">
               <span class="card-tag">Overland Park, KS</span>
@@ -311,16 +300,15 @@
     </section>
 
     <!-- Education -->
-    <section class="section">
+    <section class="section" id="schools">
       <div class="wrap">
         <p class="section-eyebrow">Education</p>
         <h2 class="section-heading">Classrooms, auditoriums, <em>district-wide</em>.</h2>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
         <div class="projects-grid">
 
           <div class="project-card">
-            <div class="project-name">Kansas City School District</div>
+            <h3 class="project-name">Kansas City School District</h3>
             <p class="project-desc">District-wide classroom AV, auditorium sound and projection, and UC platform deployment across multiple school buildings.</p>
             <div class="card-meta">
               <span class="card-tag">Kansas City, MO</span>
@@ -329,7 +317,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">Liberty School District</div>
+            <h3 class="project-name">Liberty School District</h3>
             <p class="project-desc">Classroom technology, performing arts center AV, and athletic facility sound systems across one of Missouri's largest and fastest-growing districts.</p>
             <div class="card-meta">
               <span class="card-tag">Liberty, MO</span>
@@ -338,7 +326,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">St. Joseph School District</div>
+            <h3 class="project-name">St. Joseph School District</h3>
             <p class="project-desc">AV systems for classrooms, auditoriums, and district facilities.</p>
             <div class="card-meta">
               <span class="card-tag">St. Joseph, MO</span>
@@ -347,7 +335,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">Raytown School District</div>
+            <h3 class="project-name">Raytown School District</h3>
             <p class="project-desc">Classroom AV and technology infrastructure across district schools.</p>
             <div class="card-meta">
               <span class="card-tag">Raytown, MO</span>
@@ -356,7 +344,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">Blue Springs School District</div>
+            <h3 class="project-name">Blue Springs School District</h3>
             <p class="project-desc">Performing arts center AV, classroom technology, and district-wide systems integration.</p>
             <div class="card-meta">
               <span class="card-tag">Blue Springs, MO</span>
@@ -369,16 +357,15 @@
     </section>
 
     <!-- Corporate & Studio -->
-    <section class="section">
+    <section class="section" id="studios">
       <div class="wrap">
-        <p class="section-eyebrow">Corporate  .  &amp;  .  Studio</p>
+        <p class="section-eyebrow">Corporate &amp; Studio</p>
         <h2 class="section-heading"><em>Production</em> and broadcast spaces.</h2>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
         <div class="projects-grid">
 
           <div class="project-card">
-            <div class="project-name">Meat Canyon Studio</div>
+            <h3 class="project-name">Meat Canyon Studio</h3>
             <p class="project-desc">Professional recording and production studio. Audio system design, acoustic treatment consultation, signal chain integration, and Dante-networked audio infrastructure.</p>
             <div class="card-meta">
               <span class="card-tag">Kansas City, MO</span>
@@ -392,41 +379,40 @@
     </section>
 
     <!-- AV Integration & Platforms -->
-    <section class="section">
+    <section class="section" id="systems">
       <div class="wrap">
-        <p class="section-eyebrow">Platforms  .  &amp;  .  Capabilities</p>
+        <p class="section-eyebrow">Platforms &amp; Capabilities</p>
         <h2 class="section-heading">What I <em>work with</em> every day.</h2>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
         <div class="projects-grid">
 
           <div class="project-card">
-            <div class="project-name">DSP &amp; Control</div>
+            <h3 class="project-name">DSP &amp; Control</h3>
             <p class="project-desc">Q-SYS Level 2 certified. Extron Pro, Biamp, BSS, Crestron, AMX. I configure, tune, and troubleshoot DSP systems, and I work with control system programmers to identify and resolve snags during commissioning.</p>
           </div>
 
           <div class="project-card">
-            <div class="project-name">Unified Communications</div>
+            <h3 class="project-name">Unified Communications</h3>
             <p class="project-desc">I sell, install, and commission Microsoft Teams Rooms, Zoom Rooms, Google Meet, Webex, and Cisco-based environments. Full integration with audio, video, and control subsystems in multi-vendor deployments.</p>
           </div>
 
           <div class="project-card">
-            <div class="project-name">Professional Audio</div>
+            <h3 class="project-name">Professional Audio</h3>
             <p class="project-desc">L-Acoustics and d&amp;b certified. Line arrays, distributed audio, assistive listening, live sound reinforcement for theaters, houses of worship, and performance venues.</p>
           </div>
 
           <div class="project-card">
-            <div class="project-name">Lighting &amp; Stage Systems</div>
+            <h3 class="project-name">Lighting &amp; Stage Systems</h3>
             <p class="project-desc">ETC Lighting Certified Technician. ETC and Strand console programming, DMX distribution, architectural and theatrical lighting integration, and coordinated commissioning with audio and video subsystems.</p>
           </div>
 
           <div class="project-card">
-            <div class="project-name">AV-over-IP &amp; Networking</div>
+            <h3 class="project-name">AV-over-IP &amp; Networking</h3>
             <p class="project-desc">TCP/IP, VLAN-aware planning, multicast concepts, device addressing, Dante-adjacent environments. I understand how AV rides on the network, and how to keep it from breaking the network.</p>
           </div>
 
           <div class="project-card">
-            <div class="project-name">Documentation &amp; Handoff</div>
+            <h3 class="project-name">Documentation &amp; Handoff</h3>
             <p class="project-desc">As-built schematics, cable schedules, O&amp;M documentation, and end-user training. My goal at handoff is that the client never has to call me to operate the room. But if something breaks, I answer.</p>
           </div>
 
@@ -435,16 +421,15 @@
     </section>
 
     <!-- Programming & Automation -->
-    <section class="section">
+    <section class="section" id="automation">
       <div class="wrap">
-        <p class="section-eyebrow">Automation  .  &amp;  .  Tools</p>
-        <h2 class="section-heading">I write tools to make AV work <em>faster</em> and more reliable.</h2>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <p class="section-eyebrow">Automation &amp; Tools</p>
+        <h2 class="section-heading">Software for the job site</h2>
 
         <div class="projects-grid">
 
           <div class="project-card">
-            <div class="project-name">Workflow Automation</div>
+            <h3 class="project-name">Workflow Automation</h3>
             <p class="project-desc">Python scripts that automate device validation, check signal paths, and generate configuration documentation. What used to take an afternoon of manual testing now runs in 20 minutes, and catches errors I'd miss by hand.</p>
             <div class="card-meta" style="margin-top: 12px;">
               <span class="card-tag">Python</span>
@@ -453,7 +438,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">AI &amp; Autonomous Systems Research</div>
+            <h3 class="project-name">AI &amp; Autonomous Systems Research</h3>
             <p class="project-desc">Built multi-agent orchestration frameworks, RAG pipelines, and local inference infrastructure. Active research into how autonomous agents can improve AV operations, preventative maintenance, and system validation. Write in Python, Rust, and C++.</p>
             <div class="card-meta" style="margin-top: 12px;">
               <span class="card-tag">Python</span>
@@ -463,7 +448,7 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">Commissioning Automation</div>
+            <h3 class="project-name">Commissioning Automation</h3>
             <p class="project-desc">Custom Lua scripts for Q-SYS and Extron control systems that automate room configuration, validate DSP settings, and run pre-commissioning checks before a client ever walks the room. Fewer punch-list items, faster sign-off.</p>
             <div class="card-meta" style="margin-top: 12px;">
               <span class="card-tag">Lua</span>
@@ -473,13 +458,13 @@
           </div>
 
           <div class="project-card">
-            <div class="project-name">Open-Source AV Toolkit</div>
+            <h3 class="project-name">Open-Source AV Toolkit</h3>
             <p class="project-desc">A growing library of commissioning tools for Extron, Q-SYS, Biamp, Crestron, and general AV workflows — device scanners, config backups, signal path tracers, cable schedule generators, and uptime monitors. Built in Python, Lua, and C++. Available on GitHub.</p>
             <div class="card-meta" style="margin-top: 12px;">
               <span class="card-tag">Python</span>
               <span class="card-tag">Lua</span>
               <span class="card-tag">C++</span>
-              <a href="https://github.com/simonlpaige/av-toolkit" class="card-tag" style="text-decoration: underline;">View on GitHub ↗</a>
+              <a href="https://github.com/simonlpaige/av-toolkit" class="card-tag" style="text-decoration: underline;">View on GitHub</a>
             </div>
           </div>
 
@@ -488,26 +473,25 @@
     </section>
 
     <!-- Certifications -->
-    <section class="section">
+    <section class="section" id="credentials">
       <div class="wrap">
         <p class="section-eyebrow">Certifications</p>
         <h2 class="section-heading">Current <em>credentials</em>.</h2>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
         <div class="projects-grid">
 
           <div class="project-card">
-            <div class="project-name">AVIXA</div>
+            <h3 class="project-name">AVIXA</h3>
             <p class="project-desc">CTS (Certified Technology Specialist)<br>CTS-I (Installation)<br>CTS-D (Design)<br>All current.</p>
           </div>
 
           <div class="project-card">
-            <div class="project-name">Audio &amp; DSP</div>
+            <h3 class="project-name">Audio &amp; DSP</h3>
             <p class="project-desc">Q-SYS Level 2<br>Biamp Certified<br>BSS Audio Certified<br>L-Acoustics Certified<br>d&amp;b Certified</p>
           </div>
 
           <div class="project-card">
-            <div class="project-name">Control, Lighting &amp; Platform</div>
+            <h3 class="project-name">Control, Lighting &amp; Platform</h3>
             <p class="project-desc">Extron Pro Certified<br>ETC Lighting Certified Technician<br>Absen Certified<br>Crestron · AMX · Cisco · Poly (working knowledge)<br>OSHA 10</p>
           </div>
 
@@ -516,11 +500,10 @@
     </section>
 
     <!-- Contact CTA -->
-    <section class="section collaborate">
+    <section class="section collaborate" id="contact">
       <div class="wrap">
         <p class="section-eyebrow">Contact</p>
-        <h2 class="section-heading">Got an AV project? <em>Let's talk</em>.</h2>
-        <div class="eaves" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <h2 class="section-heading">Have a room in mind?</h2>
         <p class="body-text">Courtroom, council chamber, classroom, theater, house of worship, corporate boardroom. If it needs to sound right, look right, and work right the first time, I can help.</p>
         <p class="body-text">I also build custom automation tools for AV integrators who want to speed up commissioning and catch errors before their clients do.</p>
         <div class="cta-row" style="margin-top: 32px;">
@@ -544,7 +527,7 @@
         <a href="/privacy.html">Privacy</a>
       </div>
     </div>
-    <div class="footer-credit">Built in Kansas City  .  Plain HTML, by hand  .  <a href="tel:+18163160092">(816)&nbsp;316&#8209;0092</a>  .  <a href="mailto:simon@simonlpaige.com">simon@simonlpaige.com</a>  .  MMXXVI</div>
+    <div class="footer-credit">Built in Kansas City  .  Plain HTML, by hand  .  <a href="tel:+18163160092">(816)&nbsp;316&#8209;0092</a>  .  <a href="mailto:simon@simonlpaige.com">simon@simonlpaige.com</a></div>
   </footer>
 
 </body>

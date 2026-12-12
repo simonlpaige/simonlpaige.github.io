@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 305" fill="none" stroke="#121210" stroke-linecap="round">
+  <!-- Two edges drawn separately, like the lines of a pen. -->
+  <path stroke-width="4.3" d="M-18 96C41 35 107 16 188 36c68 16 136 77 149 139 10 47-10 104-43 108-30 4-48-28-57-63-8-32-10-65-29-92-25-37-66-50-107-36C42 112 16 179-24 208"/>
+  <path stroke-width="3.3" d="M273 197c0 33 7 65 26 84"/>
+  <g fill="#121210" stroke="none">
+    <path d="M302 197c3-6 12-3 11 3-1 7-14 6-11-3Z"/>
+    <path d="M306 226c1-6 11-6 11 1-1 7-12 6-11-1Z"/>
+  </g>
+</svg>
